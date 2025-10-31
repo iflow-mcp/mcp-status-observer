@@ -1,9 +1,12 @@
 {
-  "name": "mcp-status-observer",
+  "name": "@iflow-mcp/mcp-status-observer",
   "version": "0.7.0",
   "description": "Model Context Protocol Server for monitoring Operational Status of major digital platforms in Claude Desktop",
   "main": "build/index.js",
   "type": "module",
+  "bin": {
+    "mcp-status-observer": "build/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js",
